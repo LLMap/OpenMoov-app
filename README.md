@@ -22,3 +22,6 @@ Legal
 OpenMoov is legal because it does not provide, host, or bundle any movie files as part of the app. The installer is just the app — no films included.
 
 It only reads files already on your device and fetches public metadata and poster art, which it caches locally with and without internet. It does not download, stream, or redistribute anything. Legality of any given title rests with your own copy; poster art belongs to its rights holders and is used for identification only.
+
+
+RELEASE: https://github.com/LLMap/OpenMoov-app/releases/tag/App
